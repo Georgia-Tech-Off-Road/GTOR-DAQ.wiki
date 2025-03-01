@@ -1,2 +1,2 @@
 Welcome to the GTOR-DAQ wiki!
-[[Future Project Page:Future Projects]]
+[Future Project Page](Future Projects)
