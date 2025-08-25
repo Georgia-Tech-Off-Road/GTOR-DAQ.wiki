@@ -34,7 +34,7 @@ Before you begin a project, document your ideas! For brainstorming an entirely n
 1.	As much as you can, limit the scope of your project to one piece of software. This makes it easier for other teams to work on their own projects without worrying about merge conflicts with yours!
 1.	Be conservative when laying out your timeline. Add 50% percent to your timeline deadlines from how long you think it will take. Especially on major projects, the team is relying on your project meeting deadlines (while still producing quality code!). 
 
-You’ve also talked to other team members about this project, right? Good. Once you receive approval, you can continue to the next stage.
+You’ve also talked to other team members about this project, right? Good. Once you have received approval, add you project to the [list of projects](https://github.com/Georgia-Tech-Off-Road/GTOR-DAQ/wiki/Projects).
 
 #### Definition: Project
 A project is an endeavor to expand and improve DAQ’s software suite, guided by clear objectives set within a timeline. Each project should have its own Git branch.
@@ -54,7 +54,7 @@ git branch "My-Project-Title"
 git switch "My-Project-Title"
 mkdir /"00 Libraries"/"[My New Libary]"
 git add ./"00 Libraries"/"[My New Library]"
-git commit -m "Software Creation"
+git commit -m "Software Creation: [Software Name]"
 ```
 
 **When in a project branch, only modify code within that project’s scope**. This prevents merge conflicts and a muddled commit history. If you need to work on multiple projects at once, you can always switch branches.
@@ -77,7 +77,7 @@ When in a project branch, only modify code within that project’s scope. This p
 In this stage, you should work on research and experimentation to validate the viability of your intended projects. Because the experimentation phase moves fast and (somewhat) recklessly, this phase is easier done by one person. The goal is to have 80% of research and experimentation done by the end of this stage. If you anticipate significant changes in the project’s purpose, objectives, or timeline, consult with your teammates. At the end of this phase, present your findings to your teammates. If you decide to continue with the project, update your proposal form. **Leave the original text, but add your updates in red**.
 
 #### Git Protocols
-**All commits down in the stage should be titled Experiment:[Commit Title]**. Before you transition to the next phase, your commit history should be orderly. If I were you, this would mean making clean commits from the start, however you are free to do as you wish. Use `git pull` regularly to update your codebase with other teams’ work.
+**All commits down in the stage should be titled ``[Project Acronym]-Experiment:[Commit Title]``**. Before you transition to the next phase, your commit history should be orderly. If I were you, this would mean making clean commits from the start, however you are free to do as you wish. Use `git pull` regularly to update your code base with other teams’ work.
 
 If you are developing solo, keep additions on your machine locally until they are somewhat polished. You do not have to push at any schedule but do push when possible so that teammates can view your progress!
 
@@ -89,7 +89,7 @@ If you must experiment as a team, figure out a synchronization strategy. One rec
 At this point you should have clear objectives and a timeline for this project and have done most of the research necessary. It should be relatively straightforward programming from here! If you feel that you need more hands on deck, now is a good time to get more people involved. 
 
 #### Git Protocols
-**All commits in this phase should be titled Develop:[Commit Title]. Update your codebase regularly with** `git pull`. You should push to GitHub good commits, that means clear titles and commit messages. When you feel that you have a coherent assortment of commits, create a pull request of your project branch to main. This should be done every 30 min - 4 development hrs. The goal behind this is to present a clear, coherent contribution that can be reviewed efficiently. 
+**All commits in this phase should be titled ``[Project Acronym]-Develop:[Commit Title]``. Update your codebase regularly with** `git pull`. You should push to GitHub good commits, that means clear titles and commit messages. When you feel that you have a coherent assortment of commits, create a pull request of your project branch to main. This should be done every 30 min - 4 development hrs. The goal behind this is to present a clear, coherent contribution that can be reviewed efficiently. 
 
 # Project Stage 4: Refinement
 The goal of this phase is to make sure your code is ironclad, able to resist the strains of competition and mechanical engineers. Here are the 4 main things you may need to do in this phase:
@@ -102,13 +102,13 @@ The goal of this phase is to make sure your code is ironclad, able to resist the
 For QA on software-dependent code, use the same testing framework as found in other similar scenarios in the GitHub. If you need to use a new testing framework, consult with your team! To test code that is hardware-dependent (e.g. A sensor translation library), you will need to test manually or with a hybrid approach. 
 
 #### Git Protocols
-**All commits in the phase should be titled Refine:[Insert Commit Title]**. It should go without saying but regularly update your codebase with `git pull`. Everything already said about a clean commit history still applies. Pushing to GitHub should be done at a similar or even more frequent pace than development. Create a pull request when you have made a coherent (but not too large!) contribution. 
+**All commits in the phase should be titled ``[Project Acronym]-Refine:[Insert Commit Title]``**. It should go without saying but regularly update your codebase with `git pull`. Everything already said about a clean commit history still applies. Pushing to GitHub should be done at a similar or even more frequent pace than development. Create a pull request when you have made a coherent (but not too large!) contribution. 
 
 # Project Stage 5: Release
-Finally, your project should be ready for release! It’s been battle tested and thoroughly documented (right?).  Hold your horses. Make sure that you’ve at least talked to your teammates about this. Depending on project size and impact, a meeting or presentation might be more appropriate.  Now that your code is ready, **go to the main branch of the release repository [insert link] and create a new branch titled [Project Name]/[Software Version]**. Add / update the relavant software folder(s) in that branch, replacing whatever was there previously. Name your folder(s) as follows, [Software Name] – [Software Version]. Version should be in MM.mm.bb format, where MM is the major version number, mm is minor version number, and bb is the bug / hotfix number. Once you have done all of this, create a pull request to the main branch of the release repo [insert link]. Once that pull request is approved, your code is officially in part of DAQ’s stable release code!
+Finally, your project should be ready for release! It’s been battle tested and thoroughly documented (right?).  Hold your horses. Make sure that you’ve at least talked to your teammates about this. Depending on project size and impact, a meeting or presentation might be more appropriate.  Now that your code is ready, create/modify ``version.txt`` in the main folder of your project. In  ``version.txt`` write the *new* version number in MM.mm.bb format, where MM is the major version number, mm is minor version number, and bb is the bug / hotfix number. When you are ready to finish your project, create a commit (containing only the changed ``version.txt``) titled ``[**Software** Acronym]-Release:[Version]``. Now, create a pull request to main. Once that pull request is approved, your code is officially in part of DAQ’s stable release code!
 
 # Alternative: Hotfixes
-Ideally all code pushed to release would be perfect and flawless, free of bugs and UI nuisances. Of course this is not realistic. There will be times when something slipped through, or you would like to make a minor code change or documentation update. In this case, the development overhead of the project framework does not make sense. For this we have hotfixes. Think of them as mini projects. To initiate a hotfix, fill out Hotfix.md. This defines the very specific action that you would like to fix. If you would like to work on two unrelated issues (even in the same project), you will need two hotfixes. After this, create a new branch from the branch titled Hotfix: [Hotfix title]. **All commits should be titled Hotfix:[Commit Title]**. Once your changes have been made, create a pull request to main, and then, if approved, add your code to release in the same way as a project. 
+Ideally all code pushed to release would be perfect and flawless, free of bugs and UI nuisances. Of course this is not realistic. There will be times when something slipped through, or you would like to make a minor code change or documentation update. In this case, the development overhead of the project framework does not make sense. For this we have hotfixes. Think of them as mini projects. To initiate a hotfix, fill out Hotfix.md. This defines the very specific action that you would like to fix. If you would like to work on two unrelated issues (even in the same project), you will need two hotfixes. After this, create a new branch from the branch titled ``[Software Acronym]-Hotfix: [Hotfix Title]``. **All commits should be titled Hotfix:[Commit Title]**. Once your hotfix is ready to deploy, update ``version.txt``, and create one last commit (containing only the update to ``version.txt``) titled ``[**Software** Acronym]-Release:[Version]``. Finally, create a pull request to main.
 
 
 # Additional Responsibilities 
