@@ -15,7 +15,7 @@ Detail's DAQ's development workflow and conventions (assumes basic Git knowledge
 List of all software that DAQ has created or maintains
 
 ### [Projects](https://github.com/Georgia-Tech-Off-Road/GTOR-DAQ/wiki/Projects)
-List of all projects, current of undertaken
+List of all projects, past and present
 
 ### [Future Projects](https://github.com/Georgia-Tech-Off-Road/GTOR-DAQ/wiki/Future-Projects)
 List of potential projects to do in the future
