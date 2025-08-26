@@ -1,5 +1,5 @@
 # Overview
-Welcome the the Georgia Tech Off-Road Data Acquisition ("GTOR DAQ") wiki! This is intended to be a knowledge hub to grow for future DAQ members.
+Welcome to the Georgia Tech Off-Road Data Acquisition ("GTOR DAQ") wiki! This is intended to be a knowledge hub to grow for future DAQ members.
 
 # Guides
 
