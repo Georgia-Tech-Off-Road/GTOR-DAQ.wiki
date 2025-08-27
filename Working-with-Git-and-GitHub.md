@@ -16,4 +16,15 @@ git version 2.49.0.windows.1
 
 ## Git Basics
 
+## Adding SSH Keys to Your Account
+
+SSH keys are an RSA generated public-private key set that allows for secure connection and identity verification with any server, such as GitHub. If you are only planning on using GitHub Desktop, you may skip this step and the rest of the guide. If you ever plan on using git on the command line, you will need to do this. Please follow [this guide](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account) for generating an ssh key, adding it to ssh-agent, and then associating the public key with your GitHub account:
+
 ### Cloning the repository to your machine:
+
+In your terminal (aka. Powershell / Git Bash / Command Prompt (Please avoid this last one)) type in this:
+
+```
+git clone --recurse-submodules git@github.com:Georgia-Tech-Off-Road/GTOR-DAQ.git
+```
+This will clone (download all the files) for this git repo. The ``--recurse-submodules`` is important to download all of the content in our [submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules).
