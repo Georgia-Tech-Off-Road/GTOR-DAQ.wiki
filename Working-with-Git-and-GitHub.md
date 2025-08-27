@@ -16,7 +16,7 @@ You have installed git properly if you see something like this (exact version do
 git version 2.49.0.windows.1
 ```
 
-## Setting up Git
+# Setting up Git
 
 ### Configure your global identity
 Run these commands in your choice of terminal, adjusting for your name and email of course! Any commits you create with git will have this information immutably baked into it.  
@@ -39,7 +39,7 @@ $ git clone --recurse-submodules git@github.com:Georgia-Tech-Off-Road/GTOR-DAQ.g
 This will clone (download all the files) for this git repo. The ``--recurse-submodules`` is important to download all of the content in our [submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules).
 
 
-## Basic Git
+# Basic Git
 
 ### Git Add
 
@@ -116,11 +116,11 @@ git commit
 # Takes all changes in staging area and creates a commit from them. Opens a text editor to specify title (1st line), and commit message (3rd line onward).
 ```
 
-### Git Branching
+# Git Branching
 
 If you read our [development guide](https://github.com/Georgia-Tech-Off-Road/GTOR-DAQ/wiki/Development-Guide) you'll see that we use trunk-based development. This is a strategy that uses branches *all the time*. You do not know what branches are yet, but you will once you complete the levels 1-8 of [https://learngitbranching.js.org/](https://learngitbranching.js.org/). If you are CS major you should complete levels 1-15. Remember that git is fundamentally about organizing and working with file changes. Each this tutorial has you run a basic ``git commit``, imagine that in a real setting you would have actual, very important file changes, that you are lumping into a commit.
 
-### Git Remotes
+# Git Remotes
 
 This is the final section! So far everything you have done with git has been locally, on your own computer. Obviously, to collaborate as a team, there needs to be some way to share our commits and branches with each other. For this we use GitHub. GitHub stores a copy of your repository in the cloud in a way that is easy to read and write to. The workflow for sharing your changes with teammates goes as follows:
 1. You *push* your commits to update GitHub's copy of the repository
@@ -156,7 +156,7 @@ git push origin <branch-name>
 #### Git pull
 To update your local version of the repository, run ``git pull``. This will update your local code with the remote's version. If there is a conflict, two edits to the same part of a file or folder, then things can get messy. If this is the case you will know it, git will spit out a nasty error message, please ask a more senior member of the team for help!
 
-## Further Resources
+# Further Resources
 
 Here is a compilation of further resources on git that may useful, specifically for software team members:
 
