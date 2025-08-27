@@ -156,5 +156,15 @@ git push origin <branch-name>
 #### Git pull
 To update your local version of the repository, run ``git pull``. This will update your local code with the remote's version. If there is a conflict, two edits to the same part of a file or folder, then things can get messy. If this is the case you will know it, git will spit out a nasty error message, please ask a more senior member of the team for help!
 
+## Further Resources
+
+Here is a compilation of further resources on git that may useful, specifically for software team members:
+
+### DAQ Specific
+- [Development Guide](https://github.com/Georgia-Tech-Off-Road/GTOR-DAQ/wiki/Development-Guide)
+### Global
+- [Pro Git 2nd Edition](https://git-scm.com/book/en/v2)
+
+
 
 
